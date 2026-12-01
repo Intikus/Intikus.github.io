@@ -422,4 +422,34 @@ can be moved into article class above */ pointer-events: all; }
 
 :root { background: #040406; }
 
+.coverContainer { overflow-x: hidden; overflow-y: auto; perspective: 1px; -webkit-perspective: 1px; width: 100%; aspect-ratio: 2; }
+
+.meadowCover { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
+
+.meadowImage { user-select: none; pointer-events: none; -drag: none; -moz-user-select: none; -webkit-user-drag: none; -webkit-user-select: none; }
+
+.meadowCover-horizon { transform: translateZ(-1px); z-index: -5; scale: 198.1%; }
+
+.meadowCover-city { transform: translateZ(-1.5px); z-index: -4; scale: 254.1%; }
+
+.meadowCover-monument { transform: translateZ(-2.2px); z-index: -3; scale: 379.3%; }
+
+.meadowCover-back { transform: translateZ(-2.5px); z-index: -2; scale: 388.6%; }
+
+.meadowCover-front { transform: translateZ(-2.1px); z-index: -1; scale: 375.6%; }
+
+.meadowCover-text { transform: translate3d(0, 50vw, -0.9px); z-index: -3; font-size: 120px; text-align: center; position: absolute; color: #40f; font-weight: 700; }
+
 h2 { margin-top: 0rem !important; }
+
+:root { --ink: currentColor; --ink-2: #29bbff; --ink-3: #15e966; }
+
+.fx-wave { font: 600 32px/1.1 "JetBrains Mono", monospace; letter-spacing: 1.2vw; color: var(--ink-3); }
+
+.fx-wave b { scale: 243%; font-size: 6vw; font-weight: 700; font-weight: inherit; display: inline-block; animation: fx-wave 4.3s ease-in-out infinite; animation-delay: calc(var(--i) * -.14s); }
+
+@keyframes fx-wave { 0%, 100% { transform: translateY(7px); }
+  50% { transform: translateY(-7px); } }
+.meadowCover { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
+
+.meadowCover-links { transform: translate3d(0px, 72vw, -1.4px); z-index: -2; scale: 200%; width: 100%; border: #000; }

@@ -4,15 +4,11 @@ title: Intikus' Place
 <img src="./resources/horsepfpfull.gif" id="thehors" alt="A beautiful horse eating apples">
 
 ## Newest news:
-### Album release: Overthought Madness
+### Album release: Rain Meadow OST
 
-<a href="./music/madness" id = "albumlink" style="color: #1e6bb8; display: block; width: fit-content;" >
-    <img src="/resources/Covers/Overthought Madness.png" id = "thealbum" alt="A beautiful album cover eating apples" sizes="20vw">
+<a href="./music/rwmeadow" id = "albumlink" style="color: #1e6bb8; display: block; width: fit-content;" >
+    <img src="/resources/Covers/MEADOWFRONT.png" id = "thealbum" alt="A beautiful album cover eating apples" sizes="20vw">
 </a>
-
-<html>
-  <p id="randomWord"></p>
-</html>
 
 ## <span class="animated_rainbow_2">Here's links to other positions:</span>
 
