@@ -3,8 +3,8 @@ title: Intikus' Place
 ---
 <!--{{ site.markdown }}-->
 
-# About me, what i do
+# Who's you?
 
-I'm not good when it comes to writing about myself, this whole place is a work in progress. Hello future archivists, this is the ground floor.
+I'm Markus. A reflective doer with a knack for foolishness. I go by the artist name Intikus (Int-eger + i + Mar-kus) under which I make mainly music, but i'll do all sorts of things: videos, sounds, programs, et cetera. I do whatever catches my curiosity as it is what I have the most fun with.
 
-Hello, I'm Markus. A reflective delapidated physisist with a knack for foolishness. I go by the artist name Intikus (Int-eger + i + Mar-kus). Under this name I make mainly music, as well as all sorts of things to go with it, videos, sounds, programs, et cetera. I do whatever catches my curiosity as it is what I have the most fun with.
+This whole place is a work in progress. Hello future archivists, this is the floor 1.

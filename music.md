@@ -9,6 +9,16 @@ title: Intikus' Place
 </div> -->
 
 <div class="songlist">
+    <a class="thing" href="music/rwmeadow.html">
+        <img class="cover" alt="Rain Meadow" src="resources/Covers/MEADOWFRONT.png">
+        <!-- <div class="info">
+            <h1>Overthought Madness</h1>
+            <h2>Pumpin' Electronic Album </h2>
+            <p class="project_desc">A collection of songs made as a distraction from or reflection of overthinking in stress.</p>
+            <div class="project_icons"><a href="album/b-sides-b-dies" class="icon_album">a</a></div>
+            <p class="project_credits">Album art: Nautillo</p>
+        </div> -->
+    </a>
     <a class="thing" href="https://intikus.bandcamp.com/album/electrovention">
         <img class="cover" alt="Electrovention" src="resources/Covers/Electrovention.png">
         <!-- <div class="info">
