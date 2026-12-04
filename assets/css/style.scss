@@ -2,3 +2,370 @@
 ---
 
 @import 'jekyll-theme-cayman';
+
+#subtopnav {
+    /*position:fixed;*/
+    background-color: #282A35;
+    color:#f1f1f1;
+    padding:0;
+    letter-spacing:1px;
+    /*font-family: 'Source Sans Pro Topnav', sans-serif;*/
+    font-size:0;
+    /*top:56px;*/
+    z-index:2;
+    width:fit-content;
+    white-space:nowrap;
+    overflow:auto;
+    scrollbar-width: none;
+    max-width:1750px;
+    margin:initial;
+    transform: skew(-10deg);
+    border-radius:3px;
+
+    background-image: -webkit-linear-gradient(left,#9C66FF, #ffcf40);
+    /*-webkit-animation: animatedBackground_a 5s linear infinite;
+    animation: animatedBackground_a 5s linear infinite;*/
+        background-size: contain;
+        /*font-size: 2.25rem;*/
+    --webkit-background-clip: text;
+    /*--background-color: #0000;*/
+}
+
+#subtopnav a{
+    display:inline-block;
+    width:auto;
+    margin:0!important;
+    padding:5px 15px 5px 15px !important;
+    text-decoration: none;  
+    font-size:15px!important;
+    color:#fff!important;  
+}
+#subtopnav a:hover,#subtopnav a:focus,#subtopnav a:active{
+    background-color:#fff !important;
+    color:#000 !important;
+}
+#subtopnav a.active{
+    background-color: #ffffff34!important;
+    color:#fff!important;  
+}
+.splitletter {
+display: inline-block;
+animation: 0.5s ease-in-out alternate infinite wavy;
+}
+
+.titletext:hover{
+  color: turquoise;
+}
+.titletext{
+  color: #ffff;
+}
+
+
+@keyframes wavy {
+0% { transform: translateY(1.25px); }
+100% { transform: translateY(-1.25px); }
+}
+
+
+@keyframes animatedBackground_a {
+  0% { background-position: 0 0 }
+  100% { background-position: -150px 0 }
+}
+
+.animated_rainbow_1 {
+  font-size: 70px;
+  //font-family: Arial Black, Gadget, sans-serif;
+  
+  background-image: -webkit-linear-gradient(left, #ffcf40,#9C66FF, #ffcf40);
+  -webkit-animation: animatedBackground_a 5s linear infinite;
+  animation: animatedBackground_a 5s linear infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: #0000;
+  background-clip: text;
+}
+
+.background {
+  filter: blur(10px);
+  position: absolute;
+  clear: both;
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+@keyframes animatedBackground_a {
+  0% { background-position: 0 0 }
+  100% { background-position: -150px 0 }
+}
+  
+.animated_rainbow_2 {
+  font-size: auto;
+  /*font-family: Arial Black, Gadget, sans-serif;*/
+
+  background-image: -webkit-linear-gradient(left, #ffcf40, #ff4040,#ff40df,#531599, #4cee6f, #ffcf40);
+  -webkit-animation: animatedBackground_b 4s linear infinite;
+  animation: animatedBackground_b 4s linear infinite; 
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: #0000;
+  background-clip: text;
+}
+
+@keyframes animatedBackground_b {
+  0% { 
+    background-position: 0 0;
+  } 
+  100% { 
+    background-position: -371.633px 0; 
+  }
+}
+
+#thehors {
+  //max-width: 100%;
+  transform: translateY(-2rem);
+  width: 42%;
+  max-height: 480px;
+  max-width: 480px;
+  position: absolute;
+  right:0;
+  margin-top: 0rem
+}
+
+#thealbum {
+  max-height: 350px;
+  max-width: 350px;
+}
+
+.websitesection{
+  width: 60%;
+  display: flex;
+  justify-content: left;
+  margin-bottom: 2rem;
+  padding-left: 2rem;
+}
+
+.websitebutton{
+  width: 15%;
+  position: relative;
+  float: left;
+  overflow: clip;
+  display: flex;
+  // justify-content: center;
+  // align-items: center;
+  padding: 1.5%;
+  margin-right: 0%;
+}
+// .websitecover{
+//   aspect-ratio: 1 / 1;
+//   position: relative;
+// }
+
+.songspotlight{
+  width: 100%;
+}
+.spotlightinfo{
+  width: 50%;
+}
+
+.songlist{  
+  width: 100%;
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+  font-size: 0px;
+}
+/*
+.thing::after {
+	content: "test";
+	z-index: 11;
+	position: absolute;
+	width: fit-content;
+	font-size: 20px;
+}*/
+.thing{
+  width: 33.33333%;
+  position: relative;
+  box-sizing: content-box;
+  outline: #0000 solid 0px;
+  border-radius: 0.1%;
+  /* flex-grow: 1; */
+  transition: transform .2s, opacity .2s, all .8s;
+}
+
+/* When the container is hovered, visually deprioritize the cards */
+.songlist:hover .thing {
+  filter: blur(10px);
+  // transform: translateY(6px);
+  opacity: .8;
+  outline: #0000 solid 0px;
+  /* Transition cards down slowly */
+  transition: transform 1s, opacity .2s, all .8s;
+}
+/* Override above for the hovered card to highlight it */
+.songlist .thing:hover {
+  filter: blur(0px);
+  //background-color: coral;
+  transform: translateY(-6px);
+  opacity: 1;
+  /* Make transition speed for hovered card normal again */
+  transition-duration: .2s;
+  outline: #ffffff solid 1rem;
+  z-index: 10;
+}
+
+/* Hovering the section container will cause 
+all the cards to visually deprioritize.
+We can prevent this by removing the pointer events
+from the section container so that nothing happens when 
+hovering over it, but then add back the pointer events 
+to the cards themselves so that the container hover only 
+activates when hovering a card. */
+.songlist {
+  /* remove cursor hover actions, 
+  can be moved into section class above */
+  pointer-events: none;
+}
+.thing {
+  /* add back cursor hover actions,
+  can be moved into article class above */
+  pointer-events: all;
+}
+
+
+
+.cover{
+  width: 100%;
+  height: auto;
+}
+.cover:hover{
+  width: 100%;
+}
+
+:root {
+  //background:#eeedff;
+  background:#040406;
+}
+
+// h1,h2,h3 {
+//   color: #fff;
+// }
+
+.coverContainer{
+  //perspective: 1px;
+  ////overflow: auto;
+  //position: absolute;
+	//transform-style: preserve-3d;
+  //height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  perspective: 1px;
+  -webkit-perspective: 1px;
+  width: 100%;
+  aspect-ratio: 2;
+}
+
+.meadowCover{
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.meadowImage{
+  user-select: none;
+  pointer-events: none;
+  -drag: none;
+  -moz-user-select: none;
+  -webkit-user-drag: none;
+  -webkit-user-select: none;
+}
+
+.meadowCover-horizon{
+  transform: translateZ(-1px);
+  z-index: -5;
+  scale: 198.1%; //200%; //245%
+}
+.meadowCover-city{
+  transform: translateZ(-1.5px); //-0.8px
+  z-index: -4;
+  scale: 254.1%; //250%; //176%
+}
+.meadowCover-monument{
+  transform: translateZ(-2.2px); //2.0 -0.5px
+  z-index: -3;
+  scale: 379.3%;  //306%; //250%
+}
+.meadowCover-back{
+  transform: translateZ(-2.5px); //-1.9
+  z-index: -2;
+  scale: 388.6%; //400%; //374%
+}
+.meadowCover-front{
+  transform: translateZ(-2.1px); //-3.5 //-3.1
+  z-index: -1;
+  scale: 375.6% //448%; //618%
+}
+//159rem, 37rem
+//"--I: 250%; --myHeight: -1px" src
+//"--I: 310%; --myHeight: -1.5px"
+//"--I: 360%; --myHeight: -2.0px"
+//"--I: 500%; --myHeight: -3px" src
+//"--I: 550%; --myHeight: -3.5px"
+
+.meadowCover-text{
+  //transform: translateZ(-1.8px);
+  transform: translate3d(0, 50vw, -0.9px);
+  z-index: -3;
+  font-size: 120px;
+  text-align: center;
+  position: absolute;
+  color: #40f;
+  font-weight: 700;
+}
+
+h2 {
+  margin-top: 0rem !important;
+}
+
+
+:root { --ink: currentColor; --ink-2: #29bbff; --ink-3: #15e966; }
+
+.fx-wave {
+  font: 600 32px/1.1 "JetBrains Mono", monospace;
+  letter-spacing: 1.2vw;
+  color: var(--ink-3);
+}
+.fx-wave b {
+
+  scale: 243%;
+  font-size: 6vw;
+  //position: absolute;
+  font-weight: 700;
+
+  font-weight: inherit;
+  display: inline-block;
+  animation: fx-wave 4.3s ease-in-out infinite;
+  animation-delay: calc(var(--i) * -.14s);
+}
+@keyframes fx-wave {
+  0%, 100% { transform: translateY(7px); }
+  50%      { transform: translateY(-7px); }
+}
+
+
+.meadowCover{
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.meadowCover-links{
+  transform: translate3d(0px, 72vw, -1.4px);
+  z-index: -2;
+  scale: 200%; //200%; //245%
+  width: 100%;
+  border: #000;
+}
+
