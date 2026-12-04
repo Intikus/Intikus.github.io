@@ -1,12 +1,12 @@
 <div class="coverContainer">
     <div class="meadowCover meadowCover-horizon">
-        <img src="/resources/meadow/MeadowFrontSeperated6.png" class="meadowImage">
+        <img src="/resources/meadow/MeadowFrontSeperated6.webp" class="meadowImage">
     </div>
     <div class="meadowCover meadowCover-city">
-        <img src="/resources/meadow/MeadowFrontSeperated5.png" class="meadowImage">
+        <img src="/resources/meadow/MeadowFrontSeperated5.webp" class="meadowImage">
     </div>
     <div class="meadowCover meadowCover-monument">
-        <img src="/resources/meadow/MeadowFrontSeperated4.png" class="meadowImage">
+        <img src="/resources/meadow/MeadowFrontSeperated4.webp" class="meadowImage">
     </div>
     <div class= "meadowCover meadowCover-text">
         <div class="fx-wave" role="img" aria-label="WAVE">
@@ -27,10 +27,10 @@
         <iframe style="border: 0; width: 100%; height: 120px;" src="https://bandcamp.com/EmbeddedPlayer/album=1623588820/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://intikus.bandcamp.com/album/electrovention">Electrovention by Intikus</a></iframe>
     </div>
     <div class="meadowCover meadowCover-back">
-        <img src="/resources/meadow/MeadowFrontSeperated2NoAnimal.png" class="meadowImage">
+        <img src="/resources/meadow/MeadowFrontSeperated2NoAnimal.webp" class="meadowImage">
     </div>
     <div class="meadowCover meadowCover-front">
-        <img  src="/resources/meadow/MeadowFrontSeperated1NoAnimal.png" class="meadowImage">
+        <img  src="/resources/meadow/MeadowFrontSeperated1NoAnimal.webp" class="meadowImage">
     </div>
 </div>
 
