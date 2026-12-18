@@ -12,8 +12,11 @@
         <div class= "meadowCover meadowCover-text">
             Rain Meadow
         </div>
-        <div class = "fuckwhatever" >
-            <iframe style="border: 0; width: 100%; height: 439px;" src="https://bandcamp.com/EmbeddedPlayer/album=1623588820/size=large/bgcol=ffffff/linkcol=0687f5/artwork=small/transparent=true/" seamless><a href="https://intikus.bandcamp.com/album/electrovention">Electrovention by Intikus</a></iframe>
+        <div class= "meadowCover meadowCover-othertext">
+            Release on other music platforms (Apple music, Deezer, Youtube, Spotify etc.) is delayed due to publisher's Christmas Traffic!
+        </div>
+        <div class = "fuckwhatever">
+            <iframe style="border: 0; width: 100%; height: 439px;" src="https://bandcamp.com/EmbeddedPlayer/album=1623588820/size=large/bgcol=ffffff/linkcol=0687f5/artwork=small/transparent=true/" seamless><a href="https://intikus.bandcamp.com/album/rain-meadow-ost">Rain Meadow OST by Intikus</a></iframe>
         </div>
     </div>
     <div class="meadowCover meadowCover-back">
@@ -23,5 +26,3 @@
         <img  src="/resources/meadow/MeadowFrontSeperated1NoAnimal.webp" class="meadowImage">
     </div>
 </div>
-
-It ain't up yet, but sooner than ever! Links will be here.
