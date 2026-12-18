@@ -273,7 +273,7 @@ activates when hovering a card. */
   right: 0;
   bottom: 0;
   left: 0;
-  scale: 105%;
+  scale: 107%;
   user-select: none;
   pointer-events: none;
 }
@@ -306,11 +306,11 @@ activates when hovering a card. */
 
 @keyframes sda-08-sink {
   from {
-    transform: translateY(-2%);
+    transform: translateY(-1%);
   }
 
   to {
-    transform: translateY(2%);
+    transform: translateY(1%);
   }
 }
 
@@ -330,11 +330,11 @@ activates when hovering a card. */
 
 @keyframes sda-08-sink2 {
   from {
-    transform: translateY(-3%);
+    transform: translateY(-2%);
   }
 
   to {
-    transform: translateY(3%);
+    transform: translateY(2%);
   }
 }
 
@@ -354,7 +354,7 @@ activates when hovering a card. */
 
 @keyframes sda-08-sink3 {
   from {
-    transform: translateY(-4%);
+    transform: translateY(-3%);
   }
 
   to {
@@ -404,7 +404,7 @@ activates when hovering a card. */
 
 @keyframes sda-08-sink4 {
   from {
-    transform: translateY(-8%);
+    transform: translateY(-2%);
   }
 
   to {
@@ -472,6 +472,8 @@ h2 {
   top: 50%;
   border: 0; 
   width: 100%; 
+  padding-left: 10%;
+  padding-right: 10%;
   height: 120px;
   user-select: all;
   pointer-events: all;
