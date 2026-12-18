@@ -28,10 +28,6 @@ title: Intikus' Place
     <img src="resources\icons\Youtube.png" class="logo"><span class="spacer">&ensp;</span><span class="linker">Youtube</span>
 </a>
 
-<a href="/discord" class = "boxlink" style="color: #5556ed">
-    <img src="resources\icons\DisCord.png" class="logo"><span class="spacer">&ensp;</span><span class="linker">Discord Server</span>
-</a>
-
 <a href="https://github.com/Intikus" class = "boxlink" style="color: white">
     <img src="resources\icons\GithUB.png" style ="filter: invert(1)" class="logo"><span class="spacer">&ensp;</span><span class="linker">Github</span>
 </a>

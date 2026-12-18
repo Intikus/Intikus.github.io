@@ -37,4 +37,4 @@ image: https://intikus.github.io/resources/meadow/MEADOWFRONT.webp
 
 If you're interested in maybe seeing a physical release of this (Vinyl or CDs), let me know! You can reach me on [tumblr](https://www.tumblr.com/blog/intikus) or [bsky](https://bsky.app/profile/intikus.bsky.social), or send me an email [realintikus@gmail.com](mailto:realintikus@gmail.com)
 
-Album cover art by [Kelocitta]()
+Album cover art by [Kelocitta](https://x.com/Kelocitta)
