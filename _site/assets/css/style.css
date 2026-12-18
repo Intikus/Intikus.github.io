@@ -453,8 +453,6 @@ can be moved into article class above */ pointer-events: all; }
 @supports (animation-timeline: scroll()) { .meadowCover-front { transform: translateY(0%); animation: sda-08-sink4 linear both; animation-timeline: scroll(); } }
 @keyframes sda-08-sink4 { from { transform: translateY(-8%); }
   to { transform: translateY(2%); } }
-.meadowCover-text { transform: translate3d(0, 0px, -0.9px); z-index: -3; font-size: 120px; text-align: center; position: absolute; color: #40f; font-weight: 700; }
-
 h2 { margin-top: 0rem !important; }
 
 :root { --ink: currentColor; --ink-2: #29bbff; --ink-3: #15e966; }
@@ -471,4 +469,6 @@ h2 { margin-top: 0rem !important; }
 
 .fuckwhatever { position: absolute; top: 50%; border: 0; width: 100%; height: 120px; }
 
-.meadowCover-Contents { z-index: -1; padding: 10%; }
+.meadowCover-Contents { z-index: -1; margin: 10%; }
+
+.meadowCover-text { font-size: 120px; text-align: center; position: absolute; color: #40f; font-weight: 700; }
