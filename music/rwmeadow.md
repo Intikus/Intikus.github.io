@@ -1,3 +1,8 @@
+---
+title: Rain Meadow OST Linkpage
+description: Links to all platforms it's released in
+image: https://intikus.github.io/resources/meadow/MEADOWFRONT.webp
+---
 <div class="coverContainer">
     <div class="meadowCover meadowCover-horizon">
         <img src="/resources/meadow/MeadowFrontSeperated7.webp" class="meadowImage">
