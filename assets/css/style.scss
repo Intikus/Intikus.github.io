@@ -273,7 +273,7 @@ activates when hovering a card. */
   right: 0;
   bottom: 0;
   left: 0;
-  scale: 107%;
+  scale: 109%;
   user-select: none;
   pointer-events: none;
 }
@@ -291,44 +291,68 @@ activates when hovering a card. */
 
 .meadowCover-horizon{
   //transform: translateZ(-1px);
-  z-index: -5;
+  z-index: -6;
   //scale: 222.1%; //200%; //245%
 }
 
 @supports (animation-timeline: scroll()) {
   .meadowCover-horizon {
     transform: translateY(0%);
-    scale: 110%;
-    animation: sda-08-sink linear both;
+    animation: sda-08-sink6 linear both;
     animation-timeline: scroll();
   }
 }
 
-@keyframes sda-08-sink {
+@keyframes sda-08-sink6 {
   from {
-    transform: translateY(-1%);
+    transform: translateY(-4%);
   }
 
   to {
-    transform: translateY(1%);
+    transform: translateY(6%);
   }
 }
 
-.meadowCover-city{
+.meadowCover-cityback{
+  //transform: translateZ(-1.5px); //-0.8px
+  z-index: -5;
+  //scale: 278.1%; //250%; //176%
+}
+
+@supports (animation-timeline: scroll()) {
+  .meadowCover-cityback {
+    transform: translateY(0%);
+    animation: sda-08-sink5 linear both;
+    animation-timeline: scroll();
+  }
+}
+
+@keyframes sda-08-sink5 {
+  from {
+    transform: translateY(-4%);
+  }
+
+  to {
+    transform: translateY(3%);
+  }
+}
+
+
+.meadowCover-cityfront{
   //transform: translateZ(-1.5px); //-0.8px
   z-index: -4;
   //scale: 278.1%; //250%; //176%
 }
 
 @supports (animation-timeline: scroll()) {
-  .meadowCover-city {
+  .meadowCover-cityfront {
     transform: translateY(0%);
-    animation: sda-08-sink2 linear both;
+    animation: sda-08-sink4 linear both;
     animation-timeline: scroll();
   }
 }
 
-@keyframes sda-08-sink2 {
+@keyframes sda-08-sink4 {
   from {
     transform: translateY(-2%);
   }
@@ -354,11 +378,11 @@ activates when hovering a card. */
 
 @keyframes sda-08-sink3 {
   from {
-    transform: translateY(-3%);
+    transform: translateY(-1%);
   }
 
   to {
-    transform: translateY(4%);
+    transform: translateY(-2%);
   }
 }
 
@@ -371,18 +395,18 @@ activates when hovering a card. */
 @supports (animation-timeline: scroll()) {
   .meadowCover-back {
     transform: translateY(0%);
-    animation: sda-08-sink4 linear both;
+    animation: sda-08-sink2 linear both;
     animation-timeline: scroll();
   }
 }
 
-@keyframes sda-08-sink4 {
+@keyframes sda-08-sink2 {
   from {
-    transform: translateY(-5%);
+    transform: translateY(0%);
   }
 
   to {
-    transform: translateY(8%);
+    transform: translateY(-2%);
   }
 }
 
@@ -390,25 +414,25 @@ activates when hovering a card. */
 .meadowCover-front{
   //transform: translateZ(-2.1px); //-3.5 //-3.1
   z-index: -1;
-  //scale: 344.6% //448%; //618%
+  scale: 118%;//scale: 344.6% //448%; //618%
 }
 
 
 @supports (animation-timeline: scroll()) {
   .meadowCover-front {
     transform: translateY(0%);
-    animation: sda-08-sink4 linear both;
+    animation: sda-08-sink1 linear both;
     animation-timeline: scroll();
   }
 }
 
-@keyframes sda-08-sink4 {
+@keyframes sda-08-sink1 {
   from {
     transform: translateY(-2%);
   }
 
   to {
-    transform: translateY(2%);
+    transform: translateY(-5%);
   }
 }
 
@@ -483,14 +507,15 @@ h2 {
 .meadowCover-Contents{
   z-index: -2;
   margin: 10%;
+  scale: 106%;
 }
 
 .meadowCover-text{
   //transform: translateZ(-1.8px);
   //transform: translate3d(0, 0px, -0.9px);
   //z-index: -3;
-  font-size: 60px;
-  top: 20%;
+  font-size: 54px;
+  top: 22%;
   bottom: 50%;
   text-align: center;
   position: absolute;

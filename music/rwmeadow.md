@@ -1,8 +1,11 @@
 <div class="coverContainer">
     <div class="meadowCover meadowCover-horizon">
+        <img src="/resources/meadow/MeadowFrontSeperated7.webp" class="meadowImage">
+    </div>
+    <div class="meadowCover meadowCover-cityback">
         <img src="/resources/meadow/MeadowFrontSeperated6.webp" class="meadowImage">
     </div>
-    <div class="meadowCover meadowCover-city">
+    <div class="meadowCover meadowCover-cityfront">
         <img src="/resources/meadow/MeadowFrontSeperated5.webp" class="meadowImage">
     </div>
     <div class="meadowCover meadowCover-monument">
@@ -28,3 +31,5 @@
 </div>
 
 If you're interested in maybe seeing a physical release of this (Vinyl or CDs), let me know! You can reach me on [tumblr](https://www.tumblr.com/blog/intikus) or [bsky](https://bsky.app/profile/intikus.bsky.social), or send me an email [realintikus@gmail.com](mailto:realintikus@gmail.com)
+
+Album cover art by [Kelocitta]()
