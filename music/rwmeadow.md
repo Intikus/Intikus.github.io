@@ -18,7 +18,10 @@ image: https://intikus.github.io/resources/meadow/MEADOWFRONT.webp
     </div>
     <div class= "meadowCover meadowCover-Contents">
         <div class= "meadowCover meadowCover-text">
-            Rain Meadow
+            <div class="fx-wave" aria-label="WAVE">
+                <b style="--i:0">R</b><b style="--i:1">a</b><b style="--i:2">i</b><b style="--i:3">n</b>
+                <b style="--i:3"> </b><b style="--i:4">M</b><b style="--i:5">e</b><b style="--i:6">a</b><b style="--i:7">d</b><b style="--i:8">o</b><b style="--i:9">w</b>
+            </div>
         </div>
         <div class= "meadowCover meadowCover-othertext">
             Release on other music platforms (Apple music, Deezer, Youtube, Spotify etc.) delayed due to Christmas traffic!

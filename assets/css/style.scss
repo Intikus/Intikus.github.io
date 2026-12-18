@@ -450,29 +450,6 @@ h2 {
 }
 
 
-:root { --ink: currentColor; --ink-2: #29bbff; --ink-3: #15e966; }
-
-.fx-wave {
-  font: 600 32px/1.1 "JetBrains Mono", monospace;
-  letter-spacing: 1.2vw;
-  color: var(--ink-3);
-}
-.fx-wave b {
-
-  scale: 243%;
-  font-size: 6vw;
-  //position: absolute;
-  font-weight: 700;
-
-  font-weight: inherit;
-  display: inline-block;
-  animation: fx-wave 4.3s ease-in-out infinite;
-  animation-delay: calc(var(--i) * -.14s);
-}
-@keyframes fx-wave {
-  0%, 100% { transform: translateY(7px); }
-  50%      { transform: translateY(-7px); }
-}
 
 
 .meadowCover{
@@ -522,13 +499,45 @@ h2 {
   color: #00ff64;
   font-weight: 700;
 }
+
+:root { --ink: currentColor; --ink-2: #29bbff; --ink-3: #15e966; }
+.fx-wave {
+  //font: 600 32px/1.1 "JetBrains Mono", monospace;
+  //letter-spacing: 1.2vw;
+  color: var(--ink-3);
+}
+.fx-wave b {
+
+  //scale: 243%;
+  //position: absolute;
+  font-weight: 700;
+  font-weight: inherit;
+  display: inline-block;
+  animation: fx-wave 4.3s ease-in-out infinite;
+  animation-delay: calc(var(--i) * -.14s);
+}
+@keyframes fx-wave {
+  0%, 100% { transform: translateY(7px); }
+  50%      { transform: translateY(-7px); }
+}
+
 .meadowCover-othertext {
 	top: 27%;
-	font-size: 30px;
 	text-align: center;
 	position: absolute;
 	color: #ffffff;
 	font-weight: 700;
 	line-height: 1.2;
 	scale: 84%;
+
+  @include large {
+	  font-size: 30px;
+  }
+  @include medium {
+    font-size: 20px;
+  }
+  
+  @include small {
+    font-size: 10px;
+  }
 }
