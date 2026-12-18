@@ -1,6 +1,6 @@
 ---
 title: Rain Meadow OST Linkpage
-description: Links to all platforms it's released in
+description: Soundtrack for Rain World's biggest multiplayer mod. This website links to all the platforms it's released in.  
 image: https://intikus.github.io/resources/meadow/MEADOWFRONT.webp
 ---
 <div class="coverContainer">
@@ -24,7 +24,7 @@ image: https://intikus.github.io/resources/meadow/MEADOWFRONT.webp
             </div>
         </div>
         <div class= "meadowCover meadowCover-othertext">
-            Release on other music platforms (Apple music, Deezer, Youtube, Spotify etc.) delayed due to Christmas traffic!
+            The album's only up on bandcamp for now, as the rest (Apple music, Deezer, Youtube, Spotify etc.) are delayed by the Christmas traffic!
         </div>
         <div class = "fuckwhatever">
             <iframe style="border: 0; width: 100%; height: 400px;" src="https://bandcamp.com/EmbeddedPlayer/album=2557271064/size=large/bgcol=333333/linkcol=e99708/artwork=small/transparent=true/" seamless><a href="https://intikus.bandcamp.com/album/rain-meadow-ost">Rain Meadow OST by Intikus</a></iframe>

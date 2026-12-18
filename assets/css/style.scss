@@ -522,22 +522,21 @@ h2 {
 }
 
 .meadowCover-othertext {
-	top: 27%;
+	top: 28%;
 	text-align: center;
 	position: absolute;
 	color: #ffffff;
 	font-weight: 700;
 	line-height: 1.2;
-	scale: 84%;
-
-  @include large {
-	  font-size: 30px;
-  }
-  @include medium {
-    font-size: 20px;
-  }
-  
-  @include small {
-    font-size: 10px;
-  }
+	scale: 82%;
+  font-size: 26px;
+   @include large {
+	   font-size: 26px;
+   }
+   @include medium {
+     font-size: 20px;
+   }
+   @include small {
+     font-size: 10px;
+   }
 }

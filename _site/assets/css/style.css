@@ -478,7 +478,7 @@ h2 { margin-top: 0rem !important; }
 
 @keyframes fx-wave { 0%, 100% { transform: translateY(7px); }
   50% { transform: translateY(-7px); } }
-.meadowCover-othertext { top: 27%; text-align: center; position: absolute; color: #ffffff; font-weight: 700; line-height: 1.2; scale: 84%; }
-@media screen and (min-width: 64em) { .meadowCover-othertext { font-size: 30px; } }
+.meadowCover-othertext { top: 28%; text-align: center; position: absolute; color: #ffffff; font-weight: 700; line-height: 1.2; scale: 82%; font-size: 26px; }
+@media screen and (min-width: 64em) { .meadowCover-othertext { font-size: 26px; } }
 @media screen and (min-width: 42em) and (max-width: 64em) { .meadowCover-othertext { font-size: 20px; } }
 @media screen and (max-width: 42em) { .meadowCover-othertext { font-size: 10px; } }
