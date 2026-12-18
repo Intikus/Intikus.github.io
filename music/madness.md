@@ -11,7 +11,7 @@ Bandcamp Release
 Youtube, Itunes, Webster, Etc: Click Image below.
 
 <a href="https://distrokid.com/hyperfollow/intikus/overthought-madness" id = "albumlink" class = "boxlink" style="color: #1e6bb8">
-    <img src="/resources/Covers/Overthought Madness.png" id = "thealbum" alt="A beautiful album cover eating apples" sizes="20vw">
+    <img src="/resources/Covers/Overthought Madness.webp" id = "thealbum" alt="A beautiful album cover eating apples" sizes="20vw">
 </a>
 
 <script src="/scripts/randomtagline.js" defer></script>

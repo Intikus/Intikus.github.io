@@ -5,6 +5,6 @@ Bandcamp Release
 Youtube, Itunes, Webster, Etc: Click Image below.
 
 <a href="https://distrokid.com/hyperfollow/intikus/end-of-teenage-angst" class = "boxlink" style="color: #1e6bb8">
-    <img src="/resources/Covers/end of teenage angst.png" id = "thealbum" alt="A beautiful album cover eating apples" sizes="20vw">
+    <img src="/resources/Covers/end of teenage angst.webp" id = "thealbum" alt="A beautiful album cover eating apples" sizes="20vw">
 </a>
 

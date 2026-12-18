@@ -249,19 +249,23 @@ activates when hovering a card. */
 //   color: #fff;
 // }
 
+
 .coverContainer{
   //perspective: 1px;
   ////overflow: auto;
   //position: absolute;
 	//transform-style: preserve-3d;
   //height: 100vh;
-  overflow-x: hidden;
-  overflow-y: auto;
+  //overflow-x: hidden;
+  //overflow-y: relative;
   perspective: 1px;
   -webkit-perspective: 1px;
   width: 100%;
-  aspect-ratio: 2;
+  aspect-ratio: 1;
+  position:relative;
+  overflow:clip
 }
+
 
 .meadowCover{
   position: absolute;
@@ -269,9 +273,13 @@ activates when hovering a card. */
   right: 0;
   bottom: 0;
   left: 0;
+  scale: 105%;
+  user-select: none;
+  pointer-events: none;
 }
 
 .meadowImage{
+  //display:block;
   user-select: none;
   pointer-events: none;
   -drag: none;
@@ -280,48 +288,138 @@ activates when hovering a card. */
   -webkit-user-select: none;
 }
 
+
 .meadowCover-horizon{
-  transform: translateZ(-1px);
+  //transform: translateZ(-1px);
   z-index: -5;
-  scale: 198.1%; //200%; //245%
+  //scale: 222.1%; //200%; //245%
 }
+
+@supports (animation-timeline: scroll()) {
+  .meadowCover-horizon {
+    transform: translateY(0%);
+    scale: 110%;
+    animation: sda-08-sink linear both;
+    animation-timeline: scroll();
+  }
+}
+
+@keyframes sda-08-sink {
+  from {
+    transform: translateY(-2%);
+  }
+
+  to {
+    transform: translateY(2%);
+  }
+}
+
 .meadowCover-city{
-  transform: translateZ(-1.5px); //-0.8px
+  //transform: translateZ(-1.5px); //-0.8px
   z-index: -4;
-  scale: 254.1%; //250%; //176%
+  //scale: 278.1%; //250%; //176%
 }
+
+@supports (animation-timeline: scroll()) {
+  .meadowCover-city {
+    transform: translateY(0%);
+    animation: sda-08-sink2 linear both;
+    animation-timeline: scroll();
+  }
+}
+
+@keyframes sda-08-sink2 {
+  from {
+    transform: translateY(-3%);
+  }
+
+  to {
+    transform: translateY(3%);
+  }
+}
+
 .meadowCover-monument{
-  transform: translateZ(-2.2px); //2.0 -0.5px
+  //transform: translateZ(-2.2px); //2.0 -0.5px
   z-index: -3;
-  scale: 379.3%;  //306%; //250%
+  //scale: 347.3%;  //306%; //250%
 }
+
+@supports (animation-timeline: scroll()) {
+  .meadowCover-monument {
+    transform: translateY(0%);
+    animation: sda-08-sink3 linear both;
+    animation-timeline: scroll();
+  }
+}
+
+@keyframes sda-08-sink3 {
+  from {
+    transform: translateY(-4%);
+  }
+
+  to {
+    transform: translateY(4%);
+  }
+}
+
 .meadowCover-back{
-  transform: translateZ(-2.5px); //-1.9
+  //transform: translateZ(-2.5px); //-1.9
   z-index: -2;
-  scale: 388.6%; //400%; //374%
+  //scale: 389.6%; //400%; //374%
 }
+
+@supports (animation-timeline: scroll()) {
+  .meadowCover-back {
+    transform: translateY(0%);
+    animation: sda-08-sink4 linear both;
+    animation-timeline: scroll();
+  }
+}
+
+@keyframes sda-08-sink4 {
+  from {
+    transform: translateY(-5%);
+  }
+
+  to {
+    transform: translateY(8%);
+  }
+}
+
+
 .meadowCover-front{
-  transform: translateZ(-2.1px); //-3.5 //-3.1
+  //transform: translateZ(-2.1px); //-3.5 //-3.1
   z-index: -1;
-  scale: 375.6% //448%; //618%
+  //scale: 344.6% //448%; //618%
 }
+
+
+@supports (animation-timeline: scroll()) {
+  .meadowCover-front {
+    transform: translateY(0%);
+    animation: sda-08-sink4 linear both;
+    animation-timeline: scroll();
+  }
+}
+
+@keyframes sda-08-sink4 {
+  from {
+    transform: translateY(-8%);
+  }
+
+  to {
+    transform: translateY(2%);
+  }
+}
+
+
+
 //159rem, 37rem
 //"--I: 250%; --myHeight: -1px" src
 //"--I: 310%; --myHeight: -1.5px"
 //"--I: 360%; --myHeight: -2.0px"
 //"--I: 500%; --myHeight: -3px" src
 //"--I: 550%; --myHeight: -3.5px"
-
-.meadowCover-text{
-  //transform: translateZ(-1.8px);
-  transform: translate3d(0, 50vw, -0.9px);
-  z-index: -3;
-  font-size: 120px;
-  text-align: center;
-  position: absolute;
-  color: #40f;
-  font-weight: 700;
-}
 
 h2 {
   margin-top: 0rem !important;
@@ -362,10 +460,48 @@ h2 {
 }
 
 .meadowCover-links{
-  transform: translate3d(0px, 72vw, -1.4px);
-  z-index: -2;
-  scale: 200%; //200%; //245%
-  width: 100%;
+  //transform: translate3d(0px, 0px, -1.4px);
+  z-index: -1;
+  //scale: 100%; //200%; //245%
+  //width: 100%;
   border: #000;
 }
 
+.fuckwhatever{
+  position: absolute;
+  top: 50%;
+  border: 0; 
+  width: 100%; 
+  height: 120px;
+  user-select: all;
+  pointer-events: all;
+}
+
+
+.meadowCover-Contents{
+  z-index: -2;
+  margin: 10%;
+}
+
+.meadowCover-text{
+  //transform: translateZ(-1.8px);
+  //transform: translate3d(0, 0px, -0.9px);
+  //z-index: -3;
+  font-size: 60px;
+  top: 20%;
+  bottom: 50%;
+  text-align: center;
+  position: absolute;
+  color: #00ff64;
+  font-weight: 700;
+}
+.meadowCover-othertext {
+	top: 29%;
+	font-size: 30px;
+	text-align: center;
+	position: absolute;
+	color: #ffffff;
+	font-weight: 700;
+	line-height: 1.2;
+	scale: 88%;
+}

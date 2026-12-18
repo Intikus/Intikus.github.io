@@ -7,7 +7,7 @@ title: Intikus' Place
 ### Album release: Rain Meadow OST
 
 <a href="./music/rwmeadow" id = "albumlink" style="color: #1e6bb8; display: block; width: fit-content;" >
-    <img src="/resources/Covers/MEADOWFRONT.png" id = "thealbum" alt="A beautiful album cover eating apples" sizes="20vw">
+    <img src="/resources/Covers/MEADOWFRONT.webp" id = "thealbum" alt="A beautiful album cover eating apples" sizes="20vw">
 </a>
 
 ## <span class="animated_rainbow_2">Here's links to other positions:</span>
