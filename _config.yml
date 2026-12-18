@@ -14,3 +14,10 @@ defaults:
       description: "The HUB of Intikus' links and stuff"
       color: "#FFCF40"
       shortcut ico: /resources/favicon.ico
+      twitter:
+        card: summary
+  - scope:
+      path: "music"
+    values:
+      twitter:
+        card: summary_large_image
