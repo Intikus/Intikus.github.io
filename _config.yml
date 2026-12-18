@@ -5,3 +5,12 @@ github:
 markdown: kramdown
 kramdown: 
   input: GFM
+
+defaults:
+  - scope:
+      path: "" 
+    values:
+      image: /resources/djbla.gif
+      description: "The HUB of Intikus' links and stuff"
+      color: "#FFCF40"
+      shortcut ico: /resources/favicon.ico
